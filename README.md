@@ -41,4 +41,4 @@ A Business Central extension that provides a unified overview of all your custom
 
 ## Get in Touch
 
-🌐 Website: https://navinsights.net/  
+🌐 Blog: https://wbrakowski.github.io/  
