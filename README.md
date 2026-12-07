@@ -37,6 +37,9 @@ An AL app for quickly editing or deleting table data directly inside Business Ce
 ### 🔹 Report-Overview
 A Business Central extension that provides a unified overview of all your customized reports, letting you browse, open, and run reports or pages directly from one place. Includes prefiltered report selections for common scenarios (e.g., sales and purchase), saving time navigating through menus.
 
+### 🔹 Repro-Kit
+A Business Central app that copies a record together with everything it needs, for example a sales order, into a new company in another environment, so you can reproduce an error in a local container. Personal data is replaced when the kit file is written.
+
 ---
 
 ## Get in Touch
