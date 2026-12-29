@@ -1,28 +1,27 @@
 # Hi, I’m Waldemar Brakowski
 
-I build tools for developers working with **Microsoft Dynamics 365 Business Central**. I use TypeScript to extend VS Code and AL to build apps for debugging, reporting, and data management.
+I build AL apps and VS Code extensions for **Microsoft Dynamics 365 Business Central**. I also maintain a collection of open-source tools for the BC community.
 
-[Read my blog](https://wbrakowski.github.io/) · [Explore my collection of Business Central repositories](https://github.com/wbrakowski/Most-Useful-BC-Repositories)
+## Featured repositories
 
-## Development and debugging
+### [Most Useful BC Repositories](https://github.com/wbrakowski/Most-Useful-BC-Repositories)
 
-### [AL Navigator](https://github.com/wbrakowski/AL-Navigator) · VS Code extension
+Explore my curated collection of GitHub repositories, developer tools, and resources for Business Central.
 
-Create variables and parameters with a quick fix, switch the startup object in `launch.json` with one click, or look up Microsoft translations without leaving VS Code.
+### [Record Deletion Tool](https://github.com/wbrakowski/Record-Deletion-Tool)
 
-[Install AL Navigator from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=wbrakowski.al-navigator)
+Choose which tables to clear in a Business Central company when preparing a demo or resetting test data.
 
-### [Repro Kit](https://github.com/wbrakowski/Repro-Kit) · Business Central app
+### [Admin Toolbox OnPrem](https://github.com/wbrakowski/Admin-Toolbox-OnPrem)
 
-Reproduce Business Central issues in a sandbox or local Docker container without copying the entire database.
+Inspect license information and manage data cleanup directly in on-premises Business Central installations.
 
-Select the affected record. Repro Kit collects the related records and setup, replaces personal data during export, and saves everything in a single file you can import into your test environment.
+### [AL Navigator](https://github.com/wbrakowski/AL-Navigator)
 
-## Business Central apps
+Create AL variables and parameters with a quick fix, switch the startup object, and look up Microsoft translations in VS Code. [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=wbrakowski.al-navigator)
 
-| Project | What you can do |
-| --- | --- |
-| [Report Overview](https://github.com/wbrakowski/Report-Overview) | Find and run customized reports from one place, with filters for sales and purchasing. |
-| [Table Editor](https://github.com/wbrakowski/Table-Editor) | Edit or delete individual records directly in Business Central. |
-| [Record Deletion Tool](https://github.com/wbrakowski/Record-Deletion-Tool) | Select which data to remove when cleaning up a test or demo company. |
-| [Admin Toolbox OnPrem](https://github.com/wbrakowski/Admin-Toolbox-OnPrem) | Check license information and clean up data in on-premises installations. |
+## More projects
+
+[Repro Kit](https://github.com/wbrakowski/Repro-Kit) helps you reproduce issues in a sandbox or local Docker container by exporting a record with its dependencies and setup.
+
+[Browse all repositories](https://github.com/wbrakowski?tab=repositories) · [Read my blog](https://wbrakowski.github.io/)
