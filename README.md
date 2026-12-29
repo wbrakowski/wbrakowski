@@ -14,9 +14,9 @@ Create variables and parameters with a quick fix, switch the startup object in `
 
 ### [Repro Kit](https://github.com/wbrakowski/Repro-Kit) · Business Central app
 
-A sales order fails to post. How do you debug it locally without copying the entire database?
+Reproduce Business Central issues in a sandbox or local Docker container without copying the entire database.
 
-Repro Kit exports the order along with its lines, customer, items, and related setup. It replaces personal data during export. Import the file into a sandbox or local Docker container to reproduce the issue.
+Select the affected record. Repro Kit collects the related records and setup, replaces personal data during export, and saves everything in a single file you can import into your test environment.
 
 ## Business Central apps
 
