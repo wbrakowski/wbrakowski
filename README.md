@@ -1,4 +1,4 @@
-# Hi, I’m Waldemar Brakowski 👋
+# Hi, I’m Waldemar Brakowski
 
 I build tools for developers working with **Microsoft Dynamics 365 Business Central**. I use TypeScript to extend VS Code and AL to build apps for debugging, reporting, and data management.
 
